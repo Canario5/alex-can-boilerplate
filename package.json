@@ -69,7 +69,7 @@
     "@vitest/coverage-v8": "4.1.12",
     "dependency-cruiser": "18.9.1",
     "jest-axe": "10.0.0",
-    "knip": "6.54.0",
+    "knip": "6.55.0",
     "lefthook": "2.3.2",
     "playwright": "1.65.2",
     "typescript": "5.9.3",
